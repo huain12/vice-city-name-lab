@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Gang Name Generator — 200+ Vice City Crew Names | Vice City Name Lab</title>
+<meta name="description" content="Free GTA 6 gang name generator. Create Vice City crew, cartel, neon, street, luxury and funny gang names instantly. Add your keyword, copy names, and save favorites.">
+<link rel="canonical" href="https://huain12.github.io/vice-city-name-lab/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vice City Name Lab">
+<meta property="og:title" content="GTA 6 Gang Name Generator — 200+ Vice City Crew Names | Vice City Name Lab">
+<meta property="og:description" content="Free GTA 6 gang name generator. Create Vice City crew, cartel, neon, street, luxury and funny gang names instantly. Add your keyword, copy names, and save favorites.">
+<meta property="og:url" content="https://huain12.github.io/vice-city-name-lab/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#160a33">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "GTA 6 Gang Name Generator \u2014 Vice City Name Lab", "url": "https://huain12.github.io/vice-city-name-lab/", "applicationCategory": "EntertainmentApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free GTA 6 gang name generator. Create Vice City style crew, cartel, neon, street, luxury and funny gang names instantly, with copy and favorites."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a GTA 6 gang name generator?", "acceptedAnswer": {"@type": "Answer", "text": "It is a free tool that instantly creates fictional gang and crew names in a Vice City style \u2014 neon, cartel, street, luxury, classic, or funny. Pick a style, optionally add your own keyword, and generate ten names at a time until one fits your crew."}}, {"@type": "Question", "name": "Can I use these gang names for my crew, clan, or roleplay server?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every name produced here is fictional and free to use for a GTA Online crew, a FiveM or other roleplay server gang, a Discord clan, a story, or a username. No credit is required."}}, {"@type": "Question", "name": "How do I add my own word to a gang name?", "acceptedAnswer": {"@type": "Answer", "text": "Type any word into the optional keyword box \u2014 your city, nickname, animal, or crew tag \u2014 then press Generate. The keyword is woven into every generated name, for example turning \u201cViper\u201d into names like \u201cViper Kings Syndicate\u201d or \u201cThe Neon Viper\u201d."}}, {"@type": "Question", "name": "How do favorites work?", "acceptedAnswer": {"@type": "Answer", "text": "Tap the star next to any name to save it to your favorites list. Favorites are stored in your browser with localStorage, so they are still there when you come back. You can copy or remove each favorite, or clear the whole list at any time."}}, {"@type": "Question", "name": "Are these names official GTA 6 gang names?", "acceptedAnswer": {"@type": "Answer", "text": "No. Vice City Name Lab is a fan-made tool. The names are original combinations created for fun and are not official Rockstar Games content, and this site is not affiliated with Rockstar Games or Take-Two Interactive."}}, {"@type": "Question", "name": "What makes a good Vice City gang name?", "acceptedAnswer": {"@type": "Answer", "text": "Short, memorable, and visual. The best names pair a strong image (neon, palm, velvet, concrete) with a power word (syndicate, empire, crew, family). Say it out loud \u2014 if it sounds good announced over a radio, it will work in game."}}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="./">Vice City <span>Name Lab</span></a>
+<nav aria-label="Main">
+<a href="./" aria-current="page">Gang Name Generator</a>
+<a href="gang-names/">200 Gang Names</a>
+<a href="about/">About</a>
+<a href="contact/">Contact</a>
+</nav></div></header>
+
+<main class="wrap">
+<section class="hero">
+<p class="eyebrow">Vice City Name Lab</p>
+<h1>GTA 6 <span class="grad">Gang Name Generator</span></h1>
+<p class="lede">Create a legendary Vice City crew name in seconds. Pick a style — classic Vice, neon, cartel, street, luxury, or funny — add your own keyword if you like, and generate ten fresh gang names at a time. Copy your favorite or star it for later.</p>
+</section>
+
+<section class="tool" aria-label="Gang name generator">
+<div class="controls">
+<div>
+<label for="keyword">Your keyword (optional)</label>
+<input type="text" id="keyword" placeholder="e.g. Viper, Miami, Shadow" maxlength="30" autocomplete="off">
+</div>
+<div>
+<label for="category">Style</label>
+<select id="category">
+<option value="all">All Styles</option>
+<option value="classic">Classic Vice</option>
+<option value="neon">Neon</option>
+<option value="cartel">Cartel</option>
+<option value="street">Street</option>
+<option value="luxury">Luxury</option>
+<option value="funny">Funny</option>
+</select>
+</div>
+<button type="button" class="btn" id="generate">Generate Names</button>
+</div>
+<ul class="results" id="results" aria-live="polite"></ul>
+<div class="favs">
+<div class="favs-head"><h2>&#9733; Your Favorites</h2>
+<button type="button" class="btn secondary" id="clear-favs">Clear all</button></div>
+<p class="muted" id="fav-empty">No favorites yet — tap the star next to any name to save it here. Favorites stay saved in your browser.</p>
+<ul class="fav-list" id="fav-list"></ul>
+</div>
+</section>
+
+<div class="ad-slot" aria-hidden="true">Advertisement</div>
+
+<section>
+<h2>Find the perfect name for your Vice City crew</h2>
+<p>Every crew that runs Vice City needs a name that sticks — one that looks good on a crew emblem, sounds right in voice chat, and tells rivals exactly who just rolled up. This GTA 6 gang name generator mixes hundreds of hand-picked Vice City words — palms, neon, velvet, concrete, cartels and syndicates — into thousands of unique combinations, so you can keep generating until the perfect name appears. Whether you are naming a GTA Online crew, a roleplay server gang, a Discord clan, or a character in your own story, there is a style here for you.</p>
+<p>Want ready-made inspiration instead? Browse our hand-picked list of <a href="gang-names/">200 Vice City gang names</a>, sorted by style, and tap any name to copy it.</p>
+</section>
+
+<section>
+<h2>How it works</h2>
+<div class="cards">
+<div class="card"><h3>1. Pick a style</h3><p>Choose Classic Vice for palm-tree glamour, Neon for electric night-city energy, Cartel for feared-empire vibes, Street for raw block-level grit, Luxury for velvet-and-diamonds power, or Funny when your crew runs on chaos. “All Styles” mixes everything.</p></div>
+<div class="card"><h3>2. Add a keyword (optional)</h3><p>Type a word that matters to your crew — a nickname, animal, city, or tag — and the generator builds every name around it. Leave it blank for pure random combinations.</p></div>
+<div class="card"><h3>3. Generate, copy, star</h3><p>Hit Generate for ten new names. Copy any name with one tap, or star it to save it to your favorites list, which is stored in your browser for your next visit.</p></div>
+</div>
+</section>
+
+<div class="ad-slot" aria-hidden="true">Advertisement</div>
+
+<section>
+<h2>Tips for choosing a great gang name</h2>
+<ul>
+<li><strong>Keep it short.</strong> Two or three words are easier to remember, chant, and fit on an emblem or crew tag.</li>
+<li><strong>Paint a picture.</strong> Neon, palm, velvet, concrete — one strong image beats three generic words.</li>
+<li><strong>Match the name to the crew.</strong> A luxury syndicate name suits suited-up roleplay; a street crew name suits turf wars and lowriders.</li>
+<li><strong>Say it out loud.</strong> If it sounds powerful announced like a news headline, it will land in game too.</li>
+<li><strong>Check availability.</strong> Search your chosen name in GTA Online or your roleplay server before printing it on everything.</li>
+<li><strong>Save a shortlist.</strong> Star five or six favorites, then let the crew vote — the name everyone picks is the one that lasts.</li>
+</ul>
+</section>
+
+<section>
+<h2>Frequently asked questions</h2>
+<details><summary>What is a GTA 6 gang name generator?</summary><p>It is a free tool that instantly creates fictional gang and crew names in a Vice City style — neon, cartel, street, luxury, classic, or funny. Pick a style, optionally add your own keyword, and generate ten names at a time until one fits your crew.</p></details>
+<details><summary>Can I use these gang names for my crew, clan, or roleplay server?</summary><p>Yes. Every name produced here is fictional and free to use for a GTA Online crew, a FiveM or other roleplay server gang, a Discord clan, a story, or a username. No credit is required.</p></details>
+<details><summary>How do I add my own word to a gang name?</summary><p>Type any word into the optional keyword box — your city, nickname, animal, or crew tag — then press Generate. The keyword is woven into every generated name, for example turning “Viper” into names like “Viper Kings Syndicate” or “The Neon Viper”.</p></details>
+<details><summary>How do favorites work?</summary><p>Tap the star next to any name to save it to your favorites list. Favorites are stored in your browser with localStorage, so they are still there when you come back. You can copy or remove each favorite, or clear the whole list at any time.</p></details>
+<details><summary>Are these names official GTA 6 gang names?</summary><p>No. Vice City Name Lab is a fan-made tool. The names are original combinations created for fun and are not official Rockstar Games content, and this site is not affiliated with Rockstar Games or Take-Two Interactive.</p></details>
+<details><summary>What makes a good Vice City gang name?</summary><p>Short, memorable, and visual. The best names pair a strong image (neon, palm, velvet, concrete) with a power word (syndicate, empire, crew, family). Say it out loud — if it sounds good announced over a radio, it will work in game.</p></details>
+</section>
+
+<div class="cta">
+<h2>Want 200 ready-made names?</h2>
+<p>Classic Vice, Neon, Cartel, Street, Luxury, Funny, Boss, and Female gang names — tap any name to copy it.</p>
+<p><a class="btn" href="gang-names/" style="display:inline-block;text-decoration:none">Browse 200 Vice City Gang Names</a></p>
+</div>
+</main>
+<script src="assets/app.js" defer></script>
+<footer class="site"><div class="wrap">
+<div class="links">
+<a href="./">Gang Name Generator</a>
+<a href="gang-names/">200 Vice City Gang Names</a>
+<a href="about/">About</a>
+<a href="contact/">Contact</a>
+<a href="privacy-policy/">Privacy Policy</a>
+<a href="terms/">Terms</a>
+<a href="disclaimer/">Disclaimer</a>
+</div>
+<p class="disclaimer">Vice City Name Lab is a fan-made tool and is not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive.</p>
+<p class="disclaimer">&copy; 2026 Vice City Name Lab. Names generated here are fictional and free to use for your crew, clan, roleplay server, story, or username.</p>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
